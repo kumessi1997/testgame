@@ -7,6 +7,7 @@ Cờ thú trên bàn 3×4, làm bằng [Rive](https://rive.app). Mỗi bên có 
 ## Cách chơi
 
 - **Chế độ:** chơi với máy (Dễ, Vừa, Khó) hoặc hai người chơi trên cùng một máy.
+- **Lượt đầu:** khi chơi với máy, máy đi trước, người chơi đi sau.
 - **Cách đi:** mỗi quân đi 1 ô theo các hướng được chấm trên viền quân. Bật hoặc tắt các chấm này bằng ô tick "Hướng đi".
   - Vua: 8 hướng
   - Quân đi thẳng: lên, xuống, trái, phải
